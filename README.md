@@ -1,6 +1,6 @@
 # Hi, I'm Brandon 👋
 
-📍 **Brisbane ↔ San Francisco** | 🤖 **AI Product Manager** | 🪿 **Agent Goose Founder**
+📍 **Brisbane ↔ San Francisco**
 
 Now at **Retell AI**, building voice agents and the developer platform around them. Previously Amplitude, Uber, KPMG.
 
