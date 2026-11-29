@@ -39,17 +39,17 @@ Now at **Retell AI**, building voice agents and the developer platform around th
 
 ### Retell AI Demos
 
-* 🏛️ [**Pantheon Barbell Club**](https://claude.ai/artifact/2C69jDYEneKXzdhKNYL1Vd): golden era bodybuilding gym in Austin, with an AI voice agent running the front desk phone line. Callers can ask about the gym, join, book a tour or book a class at any hour.
-  * 📥 **Inbound receptionist:** Answers every call, day or night. Callers can join, book a tour or book a class in one conversation, so no lead waits for staff.
-  * 📚 **Knowledge base:** Answers questions about the gym from a dedicated knowledge base. Every caller gets the same accurate answer.
-* 🏡 [**Enclave Estates**](https://enclave-estates.vercel.app/): luxury real estate brokerage on the California coast, where every enquiry is handled by 2 AI voice agents on Retell. Buyers and sellers can call the client line any time, or fill in a form and get a call back within 30 seconds.
-  * 📥 **Inbound concierge:** Picks up every call to the client line, day or night. It sends each caller to the right advisor and books showings, valuations or advisor calls straight into Cal.com. Every conversation is saved to a Notion CRM.
-  * 📤 **Outbound speed to lead agent:** Calls each new web lead back within 30 seconds, 8am to 9pm Pacific. It already knows what they want and where they are looking, because it reads their form. It books the next step on Cal.com, logs the call in the same Notion CRM and stops if the caller opts out.
-* 🦷 [**Annerley Dental Clinic**](https://mercer-house-dental-demo.retell-ai-8221.chatgpt.site/): dental clinic for general, cosmetic and emergency care, with an AI receptionist named Chloe answering the phones. Patients can book, move or cancel a visit, or ask for a callback, without waiting on hold.
-  * 📥 **Inbound receptionist:** Books, moves and cancels appointments in the live Cal.com calendar. It only offers times that are actually open, and confirms contact details before it books.
-  * 📚 **Knowledge base and handoff:** Answers common questions from the clinic's knowledge base. When it can't help, it sends the front desk an SMS with the caller's name, number and reason so staff can call back.
-  * 🛡️ **Guardrails:** Never quotes insurance coverage or gives dental advice. Urgent cases go to the clinic line, and emergencies go to 911.
-  * 📊 **Post call analysis:** Tags every call by outcome, visit type and sentiment. The clinic can see what patients are calling about without listening to recordings.
+* 🏛️ [**Pantheon Barbell Club**](https://claude.ai/artifact/2C69jDYEneKXzdhKNYL1Vd): golden era bodybuilding gym in Austin, with an AI voice agent staffing the front desk line. Prospects can learn about the gym, join, and book tours or classes at any hour.
+  * 📥 **Inbound receptionist:** Covers the front desk line around the clock. Converts callers into memberships, tours and class bookings in a single call, with no staff involvement.
+  * 📚 **Knowledge base:** Grounds every answer in a curated gym knowledge base, keeping responses consistent and on brand.
+* 🏡 [**Enclave Estates**](https://enclave-estates.vercel.app/): luxury real estate brokerage on the California coast, with 2 AI voice agents on Retell managing every enquiry. Buyers and sellers reach a concierge at any hour, and web leads receive a call back within 30 seconds.
+  * 📥 **Inbound concierge:** Handles the client line 24/7 and routes each caller to the right advisor. Schedules showings, valuations and advisor consultations directly in Cal.com, and records every conversation in a Notion CRM.
+  * 📤 **Outbound speed to lead agent:** Engages new web leads within 30 seconds, 8am to 9pm Pacific. Personalizes each call using the intent and location captured at sign up, books the next step in Cal.com and updates the same Notion CRM. Honors opt out requests on the call.
+* 🦷 [**Annerley Dental Clinic**](https://mercer-house-dental-demo.retell-ai-8221.chatgpt.site/): general, cosmetic and emergency dental clinic, with an AI receptionist named Chloe managing the front desk line. Patients can book, reschedule or cancel visits, or request a callback, without waiting on hold.
+  * 📥 **Inbound receptionist:** Manages the full appointment lifecycle in Cal.com, from booking to rescheduling and cancellation. Offers only confirmed availability and verifies contact details before committing a booking.
+  * 📚 **Knowledge base and escalation:** Resolves routine questions from the clinic's knowledge base. Escalates anything outside its scope by SMS to the front desk, with the caller's name, number and reason for a callback.
+  * 🛡️ **Guardrails:** Avoids insurance commitments and clinical advice. Directs urgent dental issues to the clinic line and medical emergencies to 911.
+  * 📊 **Post call analysis:** Classifies every call by outcome, visit type and sentiment, giving the clinic visibility into patient demand without manual review.
 
 ### Portfolio
 
