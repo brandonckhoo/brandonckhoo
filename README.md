@@ -41,8 +41,13 @@ Now at **Retell AI**, building voice agents and the developer platform around th
 * 🎛️ [**Conductor**](https://brandonkhoo-portfolio.vercel.app/work/retell-conductor): copilot inside the platform, 13,000 MAU and 79% weekly retention
 * 🌐 [**Conductor Everywhere**](https://brandonkhoo-portfolio.vercel.app/work/retell-conductor-everywhere): Conductor across every platform page
 * 🔀 [**Retell Workflows**](https://brandonkhoo-portfolio.vercel.app/work/retell-workflows): workflows for building voice agents on the Retell platform
-* 🏛️ [**Pantheon Barbell Club**](https://claude.ai/artifact/2C69jDYEneKXzdhKNYL1Vd): gym demo site with a 24/7 AI voice receptionist for joins, tours and class bookings
-* 🏡 [**Enclave Estates**](https://enclave-estates.vercel.app/): luxury real estate demo with inbound, outbound and chat AI agents on Retell, speed to lead calls in seconds, live Cal.com booking, smart call routing and a Notion CRM
+* 🏛️ [**Pantheon Barbell Club**](https://claude.ai/artifact/2C69jDYEneKXzdhKNYL1Vd): demo site for a golden era bodybuilding gym in Austin, built to showcase a 24/7 AI voice receptionist
+  * 📞 Handles membership joins, tour bookings and class bookings by phone, any hour of the day
+  * 🔘 Every call button on the site dials the live agent, backed by its own knowledge base
+* 🏡 [**Enclave Estates**](https://enclave-estates.vercel.app/): luxury real estate demo for a California coast brokerage, run by 2 AI voice agents on Retell
+  * 📥 **Inbound concierge:** answers the client line instantly and connects callers with the right advisor
+  * 📤 **Outbound speed to lead agent:** calls new leads back within 30 seconds, 8am to 9pm Pacific
+  * 🔗 Live Cal.com booking, smart call routing and a Notion CRM behind both agents
 
 ### AI Agents and Tools
 
