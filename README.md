@@ -50,7 +50,7 @@ Now at **Retell AI**, building voice agents and the developer platform around th
 * 🦉 [**Internal Helpdesk Agent**](https://internal-helpdesk-agent.vercel.app/): RAG agent with LLM judge scoring for relevance, accuracy and citations
 * 🎙️ [**Cosmo Labs**](https://cosmo-voice-spark.lovable.app/): voice AI agent demos built on Retell
 * 🏛️ [**Pantheon Barbell Club**](https://claude.ai/artifact/2C69jDYEneKXzdhKNYL1Vd): gym demo site with a 24/7 AI voice receptionist for joins, tours and class bookings ([repo](https://github.com/brandonckhoo/pantheon-barbell-club))
-* 🏡 [**Enclave Estates**](https://enclave-estates.vercel.app/): luxury real estate demo with inbound, outbound and chat AI agents on Retell, speed to lead calls in seconds, live Cal.com booking, warm routing and a Notion CRM
+* 🏡 [**Enclave Estates**](https://enclave-estates.vercel.app/): luxury real estate demo with inbound, outbound and chat AI agents on Retell, speed to lead calls in seconds, live Cal.com booking, smart call routing and a Notion CRM
 
 ### Apps and Games
 
