@@ -33,14 +33,25 @@ Now at **Retell AI**, building voice agents and the developer platform around th
 
 ### Retell AI
 
-* 🎛️ [**Conductor**](https://brandonkhoo-portfolio.vercel.app/work/retell-conductor): copilot for building voice agents, 2.5x faster to first production agent, 13,000 MAU and 79% weekly retention
-* 🌐 [**Conductor Everywhere**](https://brandonkhoo-portfolio.vercel.app/work/retell-conductor-everywhere): Conductor across every platform page
-* 🔀 [**Retell Workflows**](https://brandonkhoo-portfolio.vercel.app/work/retell-workflows): workflows for building voice agents on the Retell platform
+* 🎛️ [**Conductor**](https://brandonkhoo-portfolio.vercel.app/work/retell-conductor): copilot inside the platform that turns plain English into voice agents, then builds, tests and improves them with human approval
+  * 🚀 **Impact:** 2.5x faster to first production agent, 60% faster builds, 13,000 MAU and 79% weekly retention
+  * 💸 **Efficiency:** 6x lower inference cost at equal quality, and it writes 70% of simulation tests
+* 🌐 [**Conductor Everywhere**](https://brandonkhoo-portfolio.vercel.app/work/retell-conductor-everywhere): Conductor on every platform page, diagnosing failed calls where the call data, analytics and QA results live
+  * 🔍 **What it does:** groups failed calls by shared traits with likely causes, explains metric changes and builds dashboards from a written description
+  * 📊 **vCX-Hard benchmark:** 27 models graded on 1,514 tool calling cases from real contact center calls
+* 🔀 [**Retell Workflows**](https://brandonkhoo-portfolio.vercel.app/work/retell-workflows): native orchestration layer that connects live calls to CRMs, helpdesks and scheduling tools
+  * 🔌 **Integrations:** 9 shipped, including Salesforce, HubSpot, Zendesk and Calendly
+  * ⚡ **Impact:** 30% faster launches and 15%+ adoption, with independent functions running in parallel
+
+### Retell AI Demos
+
 * 🏛️ [**Pantheon Barbell Club**](https://claude.ai/artifact/2C69jDYEneKXzdhKNYL1Vd): demo site for a golden era bodybuilding gym in Austin, run by an AI voice agent
   * 📥 **Inbound receptionist:** answers calls 24/7 and handles membership joins, tour bookings and class bookings
 * 🏡 [**Enclave Estates**](https://enclave-estates.vercel.app/): luxury real estate demo for a California coast brokerage, run by 2 AI voice agents on Retell
   * 📥 **Inbound concierge:** answers the client line instantly, routes callers to the right advisor, books appointments on Cal.com and saves every call to a Notion CRM
   * 📤 **Outbound speed to lead agent:** calls new leads back within 30 seconds, 8am to 9pm Pacific, books on Cal.com and updates the same Notion CRM
+* 🦷 [**Annerley Dental Clinic**](https://mercer-house-dental-demo.retell-ai-8221.chatgpt.site/): demo site for a dental clinic, run by an AI voice receptionist on Retell
+  * 📥 **Inbound receptionist:** books, reschedules and cancels visits on Cal.com, and takes callback requests by SMS to the front desk
 
 ### Portfolio
 
