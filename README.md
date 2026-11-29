@@ -39,9 +39,8 @@ Now at **Retell AI**, building voice agents and the developer platform around th
 * 🏛️ [**Pantheon Barbell Club**](https://claude.ai/artifact/2C69jDYEneKXzdhKNYL1Vd): demo site for a golden era bodybuilding gym in Austin, run by an AI voice agent
   * 📥 **Inbound receptionist:** answers calls 24/7 and handles membership joins, tour bookings and class bookings
 * 🏡 [**Enclave Estates**](https://enclave-estates.vercel.app/): luxury real estate demo for a California coast brokerage, run by 2 AI voice agents on Retell
-  * 📥 **Inbound concierge:** answers the client line instantly and connects callers with the right advisor
-  * 📤 **Outbound speed to lead agent:** calls new leads back within 30 seconds, 8am to 9pm Pacific
-  * 🔗 Live Cal.com booking, smart call routing and a Notion CRM behind both agents
+  * 📥 **Inbound concierge:** answers the client line instantly, routes callers to the right advisor, books appointments on Cal.com and saves every call to a Notion CRM
+  * 📤 **Outbound speed to lead agent:** calls new leads back within 30 seconds, 8am to 9pm Pacific, books on Cal.com and updates the same Notion CRM
 
 ### Portfolio
 
