@@ -49,7 +49,7 @@ Now at **Retell AI**, building voice agents and the developer platform around th
 
 ### Portfolio
 
-* 🌐 [**Portfolio**](https://brandonkhoo-portfolio.vercel.app): case studies and AI projects, idea to deployed in 24 to 72 hours
+* 🌐 [**Portfolio**](https://brandonkhoo-portfolio.vercel.app): 10+ years of product work across Retell AI, Amplitude and Uber, with 8 case studies and 7 AI projects. Covers how I think and ship, from idea to a Vercel preview in 24 to 72 hours, validated with 5 to 10 customers.
 
 ## Legacy Work
 
