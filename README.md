@@ -36,7 +36,7 @@ Now at **Retell AI**, building voice agents and the developer platform around th
 * 🎛️ [**Conductor**](https://brandonkhoo-portfolio.vercel.app/work/retell-conductor): Retell's copilot for building voice agents. Describe what you want in plain English and it builds, reviews, tests and improves the agent, showing every change in the agent workflow before it reaches a live call.
 * 🌐 [**Conductor Everywhere**](https://brandonkhoo-portfolio.vercel.app/work/retell-conductor-everywhere): brings Conductor to every page of the platform, so teams can diagnose and fix agents where the call data, analytics and QA results live. It groups failed calls by shared traits, explains metric changes and builds dashboards from a written description.
 * 🔀 [**Retell Workflows**](https://brandonkhoo-portfolio.vercel.app/work/retell-workflows): native orchestration layer that connects live calls to CRMs, helpdesks and scheduling tools. It pulls context in before a call and writes outcomes back after, with integrations like Salesforce, HubSpot, Zendesk and Calendly.
-* 🧾 [**Transparent Billing**](https://docs.retellai.com/accounts/usage): a Usage tab in Billing that breaks down every charge by agent, by day and by item, across voice, chat and subscriptions. Teams can rank agents by total or unit cost, export line items and match any invoice to the usage behind it.
+* 🧾 [**Transparent Billing**](https://docs.retellai.com/accounts/usage): the new Usage tab in Billing, which breaks down every charge by agent, by day and by item, across voice, chat and subscriptions. Teams can rank agents by total or unit cost, export line items and match any invoice to the usage behind it.
 
 ### Retell AI Demos
 
