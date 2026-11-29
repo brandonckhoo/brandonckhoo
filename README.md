@@ -55,6 +55,8 @@ Now at **Retell AI**, building voice agents and the developer platform around th
 * 🦉 [**Internal Helpdesk Agent**](https://internal-helpdesk-agent.vercel.app/): RAG agent with LLM judge scoring for relevance, accuracy and citations
 * 🎙️ [**Cosmo Labs**](https://cosmo-voice-spark.lovable.app/): voice AI agent demos built on Retell
 
+## Legacy Work
+
 ### Apps and Games
 
 * ⛽ [**Watch My Fuel**](https://watchmyfuel.vercel.app/): live QLD fuel prices with map and trends
@@ -79,7 +81,7 @@ Now at **Retell AI**, building voice agents and the developer platform around th
 * 🔬 [**11x Alice ABM**](https://alice-abm-prototype.vercel.app/): account based workflow from ICP scoring to multi persona outreach
 * 🛡️ [**Drata TPRM Monitoring**](https://brandonkhoo-portfolio.vercel.app/tprm-monitoring): vendor risk monitoring that tells teams what to do next
 
-### Legacy Work
+### Earlier Agents and Tools
 
 * 🦞 **OpenClaw**: personal AI chief of staff with CPO, CTO, CMO and CRO agents across Calendar, Gmail, Discord and Sheets
 * 📚 [**OpenClaw Playbook**](https://openclaw-archive-hub.lovable.app/): curated OpenClaw use cases
