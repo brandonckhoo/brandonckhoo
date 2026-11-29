@@ -33,7 +33,7 @@ Now at **Retell AI**, building voice agents and the developer platform around th
 
 ### Retell AI
 
-* 🎛️ [**Conductor**](https://brandonkhoo-portfolio.vercel.app/work/retell-conductor): copilot inside the platform that turns plain English into voice agents, then builds, tests and improves them with human approval
+* 🎛️ [**Conductor**](https://brandonkhoo-portfolio.vercel.app/work/retell-conductor): copilot for building voice agents on Retell, with graph native review that shows every proposed change in the agent workflow and waits for human approval
   * 🚀 **Impact:** 2.5x faster to first production agent, 60% faster builds, 13,000 MAU and 79% weekly retention
   * 💸 **Efficiency:** 6x lower inference cost at equal quality, and it writes 70% of simulation tests
 * 🌐 [**Conductor Everywhere**](https://brandonkhoo-portfolio.vercel.app/work/retell-conductor-everywhere): Conductor on every platform page, diagnosing failed calls where the call data, analytics and QA results live
