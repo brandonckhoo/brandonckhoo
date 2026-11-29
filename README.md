@@ -50,6 +50,12 @@ Now at **Retell AI**, building voice agents and the developer platform around th
   * 📚 **Knowledge base and escalation:** Resolves routine questions from the clinic's knowledge base. Escalates anything outside its scope by SMS to the front desk, with the caller's name, number and reason for a callback.
   * 🛡️ **Guardrails:** Avoids insurance commitments and clinical advice. Directs urgent dental issues to the clinic line and medical emergencies to 911.
   * 📊 **Post call analysis:** Classifies every call by outcome, visit type and sentiment, giving the clinic visibility into patient demand without manual review.
+* ⚖️ [**Mason Cole Injury Law**](https://mason-cole-injury-law.vercel.app/): personal injury law firm, with an outbound AI case consultant named Andrew calling every new enquiry within seconds of the free case evaluation form. Callers are connected to a live case specialist on the same call, or booked for a callback.
+  * 📤 **Outbound speed to lead agent:** Calls each new lead within seconds of form submission. Confirms identity on a recorded line, references their case type, and warm transfers to a case specialist after privately briefing them on the lead.
+  * 📅 **Callback scheduling:** Books a specific day and time, handles time zones and daylight saving, and automatically redials when the callback is due.
+  * 🛡️ **Compliance and guardrails:** Verifies permission when someone answers on the lead's behalf and honors do not call requests at any point. Never gives legal advice or case valuations, discloses it is an AI when asked and switches to Spanish on request.
+  * 📞 **Call handling:** Detects voicemail and leaves one personalized message, hangs up on phone menus and identifies itself to call screening.
+  * 📊 **Post call analysis:** Classifies every call by outcome, who answered, contact validity and decline reason, and writes the results to a Notion CRM through webhooks.
 
 ### Portfolio
 
