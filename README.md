@@ -29,33 +29,35 @@ Now at **Retell AI**, building voice agents and the developer platform around th
 ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white)
 ![Postgres](https://img.shields.io/badge/Postgres-4169E1?style=flat&logo=postgresql&logoColor=white)
 
-## Start Here
-
-* 🎛️ [**Retell Conductor**](https://brandonkhoo-portfolio.vercel.app/work/retell-conductor): copilot for building voice agents, 2.5x faster to first production agent
-* 🌐 [**Portfolio**](https://brandonkhoo-portfolio.vercel.app): case studies and AI projects, idea to deployed in 24 to 72 hours
-
 ## Current Projects
 
 ### Retell AI
 
-* 🎛️ [**Conductor**](https://brandonkhoo-portfolio.vercel.app/work/retell-conductor): copilot inside the platform, 13,000 MAU and 79% weekly retention
+* 🎛️ [**Conductor**](https://brandonkhoo-portfolio.vercel.app/work/retell-conductor): copilot for building voice agents, 2.5x faster to first production agent, 13,000 MAU and 79% weekly retention
 * 🌐 [**Conductor Everywhere**](https://brandonkhoo-portfolio.vercel.app/work/retell-conductor-everywhere): Conductor across every platform page
 * 🔀 [**Retell Workflows**](https://brandonkhoo-portfolio.vercel.app/work/retell-workflows): workflows for building voice agents on the Retell platform
-* 🏛️ [**Pantheon Barbell Club**](https://claude.ai/artifact/2C69jDYEneKXzdhKNYL1Vd): demo site for a golden era bodybuilding gym in Austin, built to showcase a 24/7 AI voice receptionist
-  * 📞 Handles membership joins, tour bookings and class bookings by phone, any hour of the day
-  * 🔘 Every call button on the site dials the live agent, backed by its own knowledge base
+* 🏛️ [**Pantheon Barbell Club**](https://claude.ai/artifact/2C69jDYEneKXzdhKNYL1Vd): demo site for a golden era bodybuilding gym in Austin, run by an AI voice agent
+  * 📥 **Inbound receptionist:** answers calls 24/7 and handles membership joins, tour bookings and class bookings
 * 🏡 [**Enclave Estates**](https://enclave-estates.vercel.app/): luxury real estate demo for a California coast brokerage, run by 2 AI voice agents on Retell
   * 📥 **Inbound concierge:** answers the client line instantly and connects callers with the right advisor
   * 📤 **Outbound speed to lead agent:** calls new leads back within 30 seconds, 8am to 9pm Pacific
   * 🔗 Live Cal.com booking, smart call routing and a Notion CRM behind both agents
+
+### Portfolio
+
+* 🌐 [**Portfolio**](https://brandonkhoo-portfolio.vercel.app): case studies and AI projects, idea to deployed in 24 to 72 hours
+
+## Legacy Work
 
 ### AI Agents and Tools
 
 * 🧠 [**brandons-pm-os**](https://github.com/brandonckhoo/brandons-pm-os): workspace, 4 slash commands and a self improving skill
 * 🦉 [**Internal Helpdesk Agent**](https://internal-helpdesk-agent.vercel.app/): RAG agent with LLM judge scoring for relevance, accuracy and citations
 * 🎙️ [**Cosmo Labs**](https://cosmo-voice-spark.lovable.app/): voice AI agent demos built on Retell
-
-## Legacy Work
+* 🦞 **OpenClaw**: personal AI chief of staff with CPO, CTO, CMO and CRO agents across Calendar, Gmail, Discord and Sheets
+* 📚 [**OpenClaw Playbook**](https://openclaw-archive-hub.lovable.app/): curated OpenClaw use cases
+* 🧪 [**growth-experiment**](https://github.com/brandonckhoo/growth-experiment): Claude Code skill that ranked experiment ideas and set up Amplitude Experiment launches
+* 🐍 [**Awesome Python Scripts**](https://github.com/brandonckhoo/Awesome-Python-Scripts): fork of a Python automation collection
 
 ### Apps and Games
 
@@ -80,13 +82,6 @@ Now at **Retell AI**, building voice agents and the developer platform around th
 * 🧠 [**Go1 Content Intelligence**](https://brandonkhoo-portfolio.vercel.app/go1-prototype/): explainable AI learning recommendations in the LMS and Slack
 * 🔬 [**11x Alice ABM**](https://alice-abm-prototype.vercel.app/): account based workflow from ICP scoring to multi persona outreach
 * 🛡️ [**Drata TPRM Monitoring**](https://brandonkhoo-portfolio.vercel.app/tprm-monitoring): vendor risk monitoring that tells teams what to do next
-
-### Earlier Agents and Tools
-
-* 🦞 **OpenClaw**: personal AI chief of staff with CPO, CTO, CMO and CRO agents across Calendar, Gmail, Discord and Sheets
-* 📚 [**OpenClaw Playbook**](https://openclaw-archive-hub.lovable.app/): curated OpenClaw use cases
-* 🧪 [**growth-experiment**](https://github.com/brandonckhoo/growth-experiment): Claude Code skill that ranked experiment ideas and set up Amplitude Experiment launches
-* 🐍 [**Awesome Python Scripts**](https://github.com/brandonckhoo/Awesome-Python-Scripts): fork of a Python automation collection
 
 ## Select PM Results
 
