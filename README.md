@@ -41,16 +41,14 @@ Now at **Retell AI**, building voice agents and the developer platform around th
 * 🎛️ [**Conductor**](https://brandonkhoo-portfolio.vercel.app/work/retell-conductor): copilot inside the platform, 13,000 MAU and 79% weekly retention
 * 🌐 [**Conductor Everywhere**](https://brandonkhoo-portfolio.vercel.app/work/retell-conductor-everywhere): Conductor across every platform page
 * 🔀 [**Retell Workflows**](https://brandonkhoo-portfolio.vercel.app/work/retell-workflows): workflows for building voice agents on the Retell platform
-* 📞 [**Enterprise voice agents**](https://www.retellai.com/): healthcare accommodations agent at 75% successful calls against a 65% target
-* 📚 [**Docs and integrations**](https://docs.retellai.com/): CRM and telephony integrations, public docs
+* 🏛️ [**Pantheon Barbell Club**](https://claude.ai/artifact/2C69jDYEneKXzdhKNYL1Vd): gym demo site with a 24/7 AI voice receptionist for joins, tours and class bookings
+* 🏡 [**Enclave Estates**](https://enclave-estates.vercel.app/): luxury real estate demo with inbound, outbound and chat AI agents on Retell, speed to lead calls in seconds, live Cal.com booking, smart call routing and a Notion CRM
 
 ### AI Agents and Tools
 
 * 🧠 [**brandons-pm-os**](https://github.com/brandonckhoo/brandons-pm-os): workspace, 4 slash commands and a self improving skill
 * 🦉 [**Internal Helpdesk Agent**](https://internal-helpdesk-agent.vercel.app/): RAG agent with LLM judge scoring for relevance, accuracy and citations
 * 🎙️ [**Cosmo Labs**](https://cosmo-voice-spark.lovable.app/): voice AI agent demos built on Retell
-* 🏛️ [**Pantheon Barbell Club**](https://claude.ai/artifact/2C69jDYEneKXzdhKNYL1Vd): gym demo site with a 24/7 AI voice receptionist for joins, tours and class bookings ([repo](https://github.com/brandonckhoo/pantheon-barbell-club))
-* 🏡 [**Enclave Estates**](https://enclave-estates.vercel.app/): luxury real estate demo with inbound, outbound and chat AI agents on Retell, speed to lead calls in seconds, live Cal.com booking, smart call routing and a Notion CRM
 
 ### Apps and Games
 
