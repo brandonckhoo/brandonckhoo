@@ -81,7 +81,7 @@ Now at **Retell AI**, building voice agents and the developer platform around th
 ### Websites and Agency
 
 * 🏗️ [**Crevo Partners**](https://www.crevopartners.com/): AI marketing agency for local contractors
-* 🌿 [Landscaping](https://jozzycreative.crevopartners.com) · 🔧 [Plumbing](https://capplumbing.au/) · 💧 [Pressure washing](https://pro-wash-shine.lovable.app/)
+  * 🌿 [Landscaping](https://jozzycreative.crevopartners.com) · 🔧 [Plumbing](https://capplumbing.au/) · 💧 [Pressure washing](https://pro-wash-shine.lovable.app/)
 * 🪟 [**Viral Glass AI**](https://viral-glass-ai.lovable.app/): glassmorphism landing page for an AI web design agency
 * 🦷 [**Brisbane Dental**](https://moda.app/s/Iv9mOuI-Z_zpAJvMchymHQ): dental practice site
 * 🏠 [**Floating House**](https://omma.build/p/remix-floating-house-design-concept-hh0g2g): 3D home concept built with Omma
