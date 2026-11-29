@@ -40,16 +40,16 @@ Now at **Retell AI**, building voice agents and the developer platform around th
 ### Retell AI Demos
 
 * 🏛️ [**Pantheon Barbell Club**](https://claude.ai/artifact/2C69jDYEneKXzdhKNYL1Vd): golden era bodybuilding gym in Austin, with an AI voice agent running the front desk phone line. Callers can ask about the gym, join, book a tour or book a class at any hour.
-  * 📥 **Inbound receptionist:** answers calls 24/7 and handles membership joins, tour bookings and class bookings
-  * 📚 **Knowledge base:** draws its answers about the gym from a dedicated knowledge base
+  * 📥 **Inbound receptionist:** Answers every call, day or night. Callers can join, book a tour or book a class in one conversation, so no lead waits for staff.
+  * 📚 **Knowledge base:** Answers questions about the gym from a dedicated knowledge base. Every caller gets the same accurate answer.
 * 🏡 [**Enclave Estates**](https://enclave-estates.vercel.app/): luxury real estate brokerage on the California coast, where every enquiry is handled by 2 AI voice agents on Retell. Buyers and sellers can call the client line any time, or fill in a form and get a call back within 30 seconds.
-  * 📥 **Inbound concierge:** answers day or night, routes callers to the right advisor, books private showings, valuations or advisor calls on Cal.com and saves every call to a Notion CRM
-  * 📤 **Outbound speed to lead agent:** calls web leads back within 30 seconds, 8am to 9pm Pacific, picks up the intent and area they entered, updates the same Notion CRM and honors a spoken opt out
+  * 📥 **Inbound concierge:** Picks up every call to the client line, day or night. It sends each caller to the right advisor and books showings, valuations or advisor calls straight into the calendar. Every conversation is saved to the CRM.
+  * 📤 **Outbound speed to lead agent:** Calls each new web lead back within 30 seconds, 8am to 9pm Pacific. It already knows what they want and where they are looking, because it reads their form. It books the next step, logs the call and stops if the caller opts out.
 * 🦷 [**Annerley Dental Clinic**](https://mercer-house-dental-demo.retell-ai-8221.chatgpt.site/): dental clinic for general, cosmetic and emergency care, with an AI receptionist named Chloe answering the phones. Patients can book, move or cancel a visit, or ask for a callback, without waiting on hold.
-  * 📥 **Inbound receptionist:** books, reschedules and cancels visits on Cal.com, offers only real open slots and reads emails back letter by letter
-  * 📚 **Knowledge base and handoff:** answers clinic questions from a knowledge base, and when it can't help, texts the front desk the caller's name, number and reason
-  * 🛡️ **Guardrails:** never quotes insurance coverage or gives dental advice, sends urgent cases to the clinic line and emergencies to 911
-  * 📊 **Post call analysis:** logs outcome, visit type, sentiment and call success after every call
+  * 📥 **Inbound receptionist:** Books, moves and cancels appointments in the live calendar. It only offers times that are actually open, and confirms contact details before it books.
+  * 📚 **Knowledge base and handoff:** Answers common questions from the clinic's knowledge base. When it can't help, it texts the front desk the caller's details so staff can call back.
+  * 🛡️ **Guardrails:** Never quotes insurance coverage or gives dental advice. Urgent cases go to the clinic line, and emergencies go to 911.
+  * 📊 **Post call analysis:** Tags every call by outcome, visit type and sentiment. The clinic can see what patients are calling about without listening to recordings.
 
 ### Portfolio
 
